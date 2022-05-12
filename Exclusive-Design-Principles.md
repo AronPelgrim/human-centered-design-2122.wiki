@@ -6,7 +6,7 @@ Doordat ik Larissa heb kunnen observeren terwijl ze haar laptop op verschillende
 ## Ignore conventions
 Bij dit principe is het de bedoeling om de gangbare manieren van handelen van gebruikers te negeren en om dit beter werkend te maken voor je exclusieve doelgroep.
 
-Ik maak gebruik van meerdere van dezelfde buttons voor bepaalde acties, op één pagina. Namelijk één bovenaan de pagina en één onderaan de pagina. Dit is verre van gebruikelijk, maar is ideaal voor Larissa doordat ze een screenreader gebruikt en daardoor niet niet helemaal door de pagina terug te tabben om een actie uit te voeren. Voor de rest heb ik nauwkeurig de HTML geschreven, op een manier dat de belangrijke elementen worden opgelezen door de screenreader. Tot slot heb ik een niet zo gebruikelijke kleurcontrast en grootte van elementen gekozen. Maar dit werkt juist goed voor Larissa, door het kleine beetje zicht wat ze nog heeft.
+Ik maak gebruik van meerdere van dezelfde buttons voor bepaalde acties, op één pagina. Namelijk één bovenaan de pagina en één onderaan de pagina. Dit is verre van gebruikelijk, maar is ideaal voor Larissa doordat ze een screenreader gebruikt en daardoor niet niet helemaal door de pagina terug te tabben om een actie uit te voeren. Voor de rest heb ik nauwkeurig de HTML geschreven, op een manier dat de belangrijke elementen worden opgelezen door de screenreader.
 
 ## Prioritise identity
 
