@@ -18,3 +18,5 @@ Bij deze eerste test was het nog niet helemaal duidelijk wat we voor Larissa moe
 
 ## Verwerking testresultaten
 <img width="700" alt="Schermafbeelding 2022-03-08 144013" src="https://user-images.githubusercontent.com/74137185/168172205-3a5115bd-c58f-4def-8ef4-78c399c84005.png">
+
+Na deze test heb ik direct de voorkeuren van contrast en kleur, lettergrootte, maar ook de hoeveelheid content op de pagina aangepast naar de voorkeuren van Larissa. Zoals te zien op de afbeelding hierboven. 
