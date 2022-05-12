@@ -1,1 +1,3 @@
-.
+Na de eerste week met Larissa gesproken te hebben, heb ik meer het idee gekregen wat ik voor haar kan betekenen en wat ik voor haar kan ontwerpen. Zoals ik al een beetje heb laten zien, heb ik de insights van de eerste week prima in het ontwerp kunnen verwerken. Dit ontwerp ga ik deze week testen. Bij deze test zal ik aan Larissa vragen of ze hardop wil denken. Verder zal ik haar proberen niet te helpen of te sturen en ga ik proberen om te observeren.
+
+## Belangrijke insights
