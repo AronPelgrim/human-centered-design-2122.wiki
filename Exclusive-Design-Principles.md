@@ -14,3 +14,6 @@ Bij dit principe is het de bedoeling dat de identiteit van de specifieke gebruik
 Voor het ontwerp heb ik een niet zo gebruikelijke kleurcontrast en grootte van elementen gekozen. Larissa heeft laten weten dat dit juist goed werkt voor haar, door het kleine beetje zicht wat ze nog heeft. Verder heeft is oranje haar lievelingskleur en vond ze het erg leuk als dat terug zou komen in het ontwerp. Voor de rest heeft ze ook duidelijke voorkeuren kunnen geven wat betreft de verdeling van de content. Dit heb ik dan ook goed kunnen verwerken in het concept.
 
 ## Add nonsense
+Bij dit principe kan je leuke onconventionele ideeën uitproberen, om het concept voorbij het functionele te helpen.
+
+Bij dit principe was het meer het algehele concept dat wat onconventioneler, en hopelijk wat leuker is om te kunnen gebruiken. Voor de rest heb ik een animatie toegevoegd die werkt op de volledige pagina en dus ook nog een beetje zichtbaar is voor Larissa.   
